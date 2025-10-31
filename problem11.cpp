@@ -8,7 +8,6 @@ int main() {
 
     int upper = 0, lower = 0;
 
-    // Count uppercase and lowercase
     for (int i = 0; i < s.length(); i++) {
         if (s[i] >= 'A' && s[i] <= 'Z') {
             upper++;
